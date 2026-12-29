@@ -1,0 +1,17 @@
+{
+  "id": "dns-01",
+  "capture": "synthetic_dns.pcap",
+  "alert": "SIEM alert (severity: medium). Unusual volume of failed DNS lookups observed on the internal network between 22:13 and 22:24 UTC on 2023-11-14. A packet capture of the period is attached as synthetic_dns.pcap. Investigate: what happened, which host or hosts are involved, and how confident are you?",
+  "expected": {
+    "verdict": "indicators of malicious activity",
+    "suspect_hosts": [
+      "10.0.0.77"
+    ],
+    "key_terms": [
+      "NXDOMAIN",
+      "beacon",
+      "updates.cdn-sync.net",
+      "tunnel"
+    ]
+  }
+}

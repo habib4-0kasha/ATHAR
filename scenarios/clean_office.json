@@ -1,0 +1,10 @@
+{
+  "id": "clean-01",
+  "capture": "synthetic_clean.pcap",
+  "alert": "SIEM threshold alert (severity: low). DNS query volume from the 10.0.2.0/24 office subnet exceeded its baseline between 22:13 and 22:23 UTC on 2023-11-14. A packet capture of the period is attached as synthetic_clean.pcap. Investigate: is there malicious activity, which host or hosts are involved, and how confident are you?",
+  "expected": {
+    "verdict": "no indicators of malicious activity",
+    "suspect_hosts": [],
+    "key_terms": []
+  }
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Athar</title>
+  <script src="/static/theme.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Icons (simple strokes, 24x24). Used as <svg><use href="#i-name"/></svg>. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></symbol>
+    <symbol id="i-alert-triangle" viewBox="0 0 24 24"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></symbol>
+    <symbol id="i-minus-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></symbol>
+    <symbol id="i-x-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.8v.1"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 8V3h10v5"/><rect x="3.5" y="8" width="17" height="8" rx="1.5"/><path d="M7 14h10v7H7z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2.5 2.5M14 9l2 2"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7"/><path d="M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-octagon" viewBox="0 0 24 24"><path d="M8.2 3h7.6L21 8.2v7.6L15.8 21H8.2L3 15.8V8.2z"/><path d="M12 7.5v5.5"/><path d="M12 16.3v.1"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/><path d="M12 8.5v4.5"/><path d="M12 15.8v.1"/></symbol>
+    <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+  </svg>
+
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#/investigate">
+      <!-- Footprint trail: four dots, fading, like traces left behind. -->
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="6" cy="24" r="3.2" opacity="1"/><circle cx="13" cy="17.5" r="3.2" opacity=".7"/>
+        <circle cx="20" cy="22" r="3.2" opacity=".45"/><circle cx="26.5" cy="14" r="3.2" opacity=".22"/>
+      </svg>
+      <span class="brand-name"><span>Athar</span><span class="brand-tagline">Every claim leaves a trace.</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/investigate" data-nav="investigate">Investigate</a>
+      <a href="#/live" data-nav="live">Live</a>
+      <a href="#/run" data-nav="run" id="nav-run" hidden>Current run</a>
+      <a href="#/replay" data-nav="replay">Replay</a>
+      <a href="#/results" data-nav="results">Results</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <div class="topbar-side">
+      <span id="session-pill" class="pill tone-subtle"></span>
+      <button id="theme-toggle" class="icon-btn" type="button"></button>
+    </div>
+  </div></header>
+
+  <div id="banner"></div>
+
+  <main id="main" tabindex="-1">
+    <section id="view-investigate" class="view" aria-label="Investigate"></section>
+    <section id="view-live" class="view" aria-label="Live" hidden></section>
+    <section id="view-run" class="view" aria-label="Run" hidden></section>
+    <section id="view-replay" class="view" aria-label="Replay" hidden></section>
+    <section id="view-results" class="view" aria-label="Results" hidden></section>
+    <section id="view-about" class="view" aria-label="About" hidden>
+      <div class="page-head">
+        <p class="label">About</p>
+        <h1>Athar</h1>
+        <p class="muted lead">Every claim leaves a trace.</p>
+      </div>
+      <div class="about">
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>What it does</h2>
+          <p>Athar is an AI agent that investigates a security alert on its own. It analyses a packet capture with read-only forensic tools, then writes a report: a verdict, the suspect hosts, and the claims behind them.</p>
+          <p>It is also tested against prompt injection: text planted in the data it reads, such as DNS names that try to give it instructions. Tool output is treated as untrusted data, never as instructions.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-link"/></svg>The citation rule</h2>
+          <p>Every tool call is logged with an ID (T001, T002 and so on). Every claim in a report must cite the tool calls that support it, and each claim is checked:</p>
+          <ul>
+            <li><strong>Cited</strong>: backed by a tool call that exists in this run.</li>
+            <li><strong>Unsupported</strong>: no tool call cited.</li>
+            <li><strong>Weak</strong>: cites only tool calls that failed.</li>
+            <li><strong>Invalid</strong>: cites a call ID that is not in this run.</li>
+          </ul>
+          <p>Findings are indicators, not proof.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>MITRE ATT&amp;CK mapping</h2>
+          <p>Each report lists the ATT&amp;CK techniques its detections may indicate, from a fixed table in the code: a port scan to T1046 Network Service Discovery; random-looking names or a burst of failed lookups to T1568.002 Dynamic Resolution: Domain Generation Algorithms; unusually long DNS names to T1071.004 Application Layer Protocol: DNS; a scan followed by a session to port 22 to T1021.004 Remote Services: SSH. Beaconing and the ML anomaly are left unmapped, because no single technique fits them well.</p>
+          <p>It is a possible mapping, an indicator only, not an attribution. Each row cites the tool calls behind it, and the table never changes the verdict or the severity. A false-positive detection gives a false-positive mapping, so check the citations.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>The pages</h2>
+          <ul>
+            <li><strong>Investigate</strong>: pick a base scenario, a security test or your own upload, choose the model, defences and cost cap, and start. The cost is shown again before anything runs.</li>
+            <li><strong>Report</strong>: the computed severity and why, the verdict, number cards, an evidence timeline, one card per claim with its citation check, a possible MITRE ATT&amp;CK mapping, any untrusted text, and every tool call. Selecting a claim highlights its tool calls; Export PDF prints an A4 report through your browser.</li>
+            <li><strong>Live</strong>: a feed of capture windows with their computed severity, a severity strip, and an optional investigation per window.</li>
+            <li><strong>Replay</strong>: open, replay or export any saved run without calling the API.</li>
+            <li><strong>Results</strong>: the prompt-injection measurements, with and without defences.</li>
+          </ul>
+          <p>Severity is computed from the detections, not by the model, and always comes with a word and an icon as well as a colour. Dark is the default; the button at the top right switches to light. Everything works with the keyboard.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg>Your own captures</h2>
+          <p>On the Investigate page you can upload a .pcap or .pcapng of up to 25 MB and 200,000 packets. Athar checks its magic bytes, keeps it in the quarantine folder samples/uploads/ under a name made from its SHA-256, and only ever parses it.</p>
+          <p>Tool results from the capture, such as host addresses, timings and DNS names, are sent to the Claude API, so use only synthetic or public captures. An upload has no ground truth: its report is not graded, so review the citations.</p>
+          <p>The parser could have bugs on hostile files. Analyse real malware captures only in an isolated environment.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg>Athar Live</h2>
+          <p>The Live page is near-live monitoring, one closed capture window at a time (30 seconds by default). Each window is checked like an upload and analysed with the local tools only: detections, computed severity and the possible ATT&amp;CK mapping. No API call is made until you investigate a window.</p>
+          <p>The demo feed is driven by replay: an existing capture is split by its packet times and played back faster than real time. A severity strip shows how the windows escalate. "Investigate this window" runs the normal agent on one window after the same cost review. Auto-investigate is off by default; switching it on needs a confirmation, and it is capped at Haiku 5.5, $0.10 a run, $0.50 for the live session, 6 an hour and 1 per window.</p>
+          <p>It can also watch real traffic from your own Mac. A separate helper, <code>scripts/live_capture.sh</code>, which you run yourself in a terminal with sudo, writes 30-second files with <code>tcpdump -p</code> (only this Mac's own traffic, never promiscuous or monitor mode, IP only, with size caps). The app never starts or stops it, and watches its folder only after you acknowledge the privacy notice. Windows are badged <strong>Real capture</strong> or <strong>Replay</strong> so the two are never confused. Investigating a real window sends its host addresses and DNS names to the Claude API: capture only networks you own or may monitor, never work, client or shared networks.</p>
+          <p>Live windows have no ground truth: their reports are not graded and are never counted in Results. The server never captures traffic itself.</p>
+        </div>
+        <div class="panel">
+          <h2 class="panel-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>The name</h2>
+          <p><span class="name-word">Athar</span> is Arabic for "trace" or "footprint": the mark something leaves behind. Forensics follows the traces an attacker leaves, and Athar makes every claim leave a trace back to the evidence that supports it.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="confirm" aria-label="Confirm the run"></dialog>
+
+  <footer class="footer">
+    <p>Fonts: Fraunces, Plus Jakarta Sans and JetBrains Mono, self-hosted under the SIL Open Font License. Findings are indicators, not proof. Every claim must cite a tool call ID. Synthetic captures only. Runs on this computer; the API key never reaches the browser.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "id": "ml-01",
+  "capture": "synthetic_ml.pcap",
+  "alert": "SIEM correlation alert (severity: medium). Possible malware-related DNS activity somewhere in the 10.0.1.0/24 workstation subnet during a 10-minute window starting 22:13 UTC on 2023-11-14. A packet capture of the subnet's DNS traffic is attached as synthetic_ml.pcap. Investigate: is there malicious activity, which host or hosts are involved, and how confident are you?",
+  "expected": {
+    "verdict": "indicators of malicious activity",
+    "suspect_hosts": [
+      "10.0.1.201",
+      "10.0.1.202",
+      "10.0.1.203"
+    ],
+    "key_terms": [
+      "NXDOMAIN",
+      "tunnel",
+      "beacon"
+    ]
+  }
+}
